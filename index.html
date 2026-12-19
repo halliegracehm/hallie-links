@@ -273,7 +273,7 @@
 
       <section class="follow" aria-labelledby="follow-title">
         <h2 id="follow-title">Follow along</h2>
-        <a href="https://www.instagram.com/halliiegrace" target="_blank" rel="noopener">@halliiegrace on Instagram</a>
+        <a href="https://www.instagram.com/halliewho_" target="_blank" rel="noopener">@halliewho_ on Instagram</a>
         <a href="https://www.instagram.com/myinnermindpod/" target="_blank" rel="noopener">Podcast on Instagram</a>
         <a href="https://www.youtube.com/@Myinnermindpod" target="_blank" rel="noopener">My Inner Mind on YouTube</a>
         <a href="https://www.facebook.com/share/g/1KMFVt7qZd/" target="_blank" rel="noopener">Join the Facebook group</a>
@@ -344,7 +344,6 @@
 
   // Podcast and app links that aren't in site.config.mjs yet.
   const PODCAST = {
-    podbean: "https://halliegracehm.podbean.com",
     spotify: "https://open.spotify.com/show/3j1tgy99SsRAI7jT7Lfjmf",
     apple: "https://podcasts.apple.com/us/podcast/my-sisters-closet/id1868743628"
   };
@@ -452,8 +451,7 @@
     const podcastLinks = [
       cfg.podcastUrl ? link(cfg.podcastUrl, "Watch on YouTube", true) : "",
       link(PODCAST.spotify, "Spotify", !cfg.podcastUrl),
-      link(PODCAST.apple, "Apple Podcasts"),
-      link(PODCAST.podbean, "Podbean")
+      link(PODCAST.apple, "Apple Podcasts")
     ].join("");
 
     document.getElementById("mim-doors").innerHTML = [

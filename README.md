@@ -6,7 +6,7 @@ The "start here" page for the Hallie Who and My Inner Mind ecosystem.
 
 - **Prices, talks, booking links, books, the seasonal printable, App Store and YouTube links:** edit `site.config.mjs` in the `halliewho-site` repo. This page reads that file live, so both sites stay in sync. (The CDN can take up to 12 hours to show a change.)
 - **Main site address:** at the top of the script in `index.html`, `SITE` points to `https://halliewho-site.vercel.app`. Change it to `https://halliewho.com` after the domain switch.
-- **Podcast links (Spotify, Apple, Podbean):** the `PODCAST` block at the top of the script in `index.html`.
+- **Podcast links (Spotify, Apple):** the `PODCAST` block at the top of the script in `index.html`.
 
 ## Forms
 
